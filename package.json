@@ -1,0 +1,32 @@
+{
+  "name": "trading-calendar",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A Uniswap v4 dynamic-fee hook that gives a pool a weekly UTC trading session: a low fee in session, a higher fee when closed, and a linear ramp between them instead of a revert.",
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/nirholas/trading-calendar.git"
+  },
+  "homepage": "https://trading-calendar-6bp.pages.dev",
+  "keywords": [
+    "uniswap",
+    "uniswap-v4",
+    "uniswap-hooks",
+    "uniswap-v4-hooks",
+    "solidity",
+    "foundry",
+    "defi",
+    "amm",
+    "dynamic-fee",
+    "trading-hours",
+    "schedule",
+    "rwa",
+    "oracle-free"
+  ],
+  "scripts": {
+    "build": "node web/build.mjs",
+    "contracts:build": "forge build",
+    "contracts:test": "forge test"
+  }
+}
